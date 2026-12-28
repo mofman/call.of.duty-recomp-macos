@@ -1,0 +1,24 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Call of Duty",
+  "wikidata": "Q211096",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "project": "Call of Duty Recomp for macOS",
+  "status": "playable",
+  "targets": ["macOS"],
+  "approach": "Static recompilation of the Windows x86 executables and DLLs to C, with a native SDL3 and Metal runtime",
+  "original": {
+    "revision": "1.5",
+    "files": [
+      {
+        "name": "CoDMP.exe",
+        "sha1": "712c3e0b7766714e8f7d90f982bd1711ae5ac426",
+        "crc32": "59b8b6df",
+        "size": 1830912
+      }
+    ]
+  },
+  "maintainers": [{ "name": "mofman", "link": "https://github.com/mofman" }],
+  "notes": "Apple silicon only. Separate single-player and multiplayer executables. Needs a retail copy of the original 2003 game with the official 1.5 patch; see the README for setup. Full campaign and multiplayer compatibility not yet verified."
+}
